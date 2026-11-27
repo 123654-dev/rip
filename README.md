@@ -78,4 +78,4 @@ src-tauri/          Rust shell; writes the exported PNG to disk
 
 ## License
 
-MIT. `package.json`. glfx.js is © Evan Wallace and MIT-licensed.
+This repository is MIT-licensed. glfx.js is © Evan Wallace and MIT-licensed.
